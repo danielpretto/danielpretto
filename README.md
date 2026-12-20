@@ -1,13 +1,14 @@
 ### Olá! Daniel Pretto aqui... 🤘 Espero que esteja tudo bem por aí!
 ##
 ### Um pouco sobre mim.
-- 🏥 Atualmente, trabalho como Analista de Sistemas em um Hospital de Grande Porte, responsável pela área de Apoio Assistencial
+- 🏥 Atualmente, trabalho como Consultor de Implantação/Parametrização/Treinamento sistema Bionexo Tasy ERP 
 - 🛡️ Formação Técnica em Programação Delphi
 - 🖥️ Formação Gestão da Tecnologia da Informação
 - 🧑‍💻 Interesse em programação Mobile, UI/UX, PowerBI e iniciando programação Web.
 - 📚 Interesse em leituras voltadas para História do Brasil, Literatura Nacional, Literatura Internacional, Programação, Tecnologia e Música.
+- Tenho uma loja online de Camisetas e acessórios voltados a Literatura. [letrape.store](https://letrape.store/)
 - 🎸 Bass
-- 📻 Rock, Heavy Metal
+- 📻 Rock, Heavy Metal, música boa
 - 🚴 Bike
 - 🎮 Xbox
 ##
